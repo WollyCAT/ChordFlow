@@ -1,0 +1,5 @@
+{
+  "name": "ChordFlow",
+  "description": "An interactive chord progression builder assisting musicians in visualizing, exploring, and creating harmonic paths with music theory and AI suggestions.",
+  "requestFramePermissions": []
+}
